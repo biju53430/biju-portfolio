@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<style>
+  .nav{
+    position: fixed;
+    top: 30px;
+    right: 100px;
+    background-color: none;
+    z-index: 100;
+    
+}
+body{
+    background-color: black;
+    color: aliceblue;
+    height: 3000px;
+}
+.Home{
+    color: white;
+    text-decoration: none;
+    font-size: 1vw;
+    font-weight: 500;
+    margin: 30px;
+    transition: all;
+    transition-duration: 0.5s;
+    z-index: 100;
+}
+.Home:hover{
+  font-size: 28px;
+}
+#music-btn{
+    height: 40px;
+    width: 40px;
+   position: fixed;
+   top: 30px;
+   left: 20px;
+   transition: all;
+   transition-duration: 0.5s;
+}
+#music-btn:hover{
+    height: 50px;
+    width: 50px;
+}
+#project-bg{
+    height: 100vh;
+    width: 100%;
+}
+#heading{
+    font-size: 6vw;
+    position:absolute;
+    top: 100px;
+    left: 300px;
+}
+#mobile-bg{
+    display: none;
+}
+.project-img{
+display:  grid;
+gap: 50px;
+}
+#project-img{
+    height: 400px;
+    z-index: 100;
+position: relative;
+top: 300px;
+left: 400px;
+border-radius: 20px;
+box-shadow: 1px 1px 10px skyblue;
+transition: all;
+transition-duration: 1s;
+}
+#project-img:hover{
+    box-shadow: 1px 1px 10px blue;
+    height:420px ;
+}
+
+/* Tablet and up */
+@media (min-width: 668px) {
+    .inner-div {
+        height: 20vh;
+        width: 20vh;
+        position: relative;
+        right: 30px;
+        
+        padding: 0px;
+        display: block;
+    }
+}
+
+/* mobile  */
+@media (max-width:600px) {
+    .inner-div {
+        height: 14vh;
+        width: 14vh;
+        position: relative;
+        right: 30px;
+        padding: 0px;
+        display: block;
+        margin: 20px;
+    }
+    .project-gallery{
+    display: block;
+   position: absolute;
+   top: 250px;
+    padding: 130px;
+  
+}
+
+#mobile-bg{
+    height: 120vh;
+    width: 100%;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    z-index: -10;
+}
+
+#project-bg{
+    display: none;
+}
+.nav{
+    position: fixed;
+    top: 10px;
+   left:00px;
+    background-color: none;
+    z-index: 1000000;
+    
+}
+
+.Home{
+    color: white;
+    text-decoration: none;
+    font-size: 3.4vw;
+    font-weight: 500;
+    margin: 10px;
+    transition: all;
+    transition-duration: 0.5s;
+    z-index: 100;
+}
+.Home:hover{
+  font-size: 28px;
+}
+#music-btn{
+    height: 5.6vh;
+    width: 5.6vh;
+   position: fixed;
+   top: 0px;
+  left: 310px;
+   transition: all;
+   transition-duration: 0.5s;
+   z-index: 10000;
+}
+#music-btn:hover{
+    height: 50px;
+    width: 50px;
+}
+#hii{
+    color: blue;
+    background-position:none;
+    background: fixed;
+    background-color: pink;
+    text-align: center;
+    text-decoration:none;
+
+}
+#heading{
+   position: absolute;
+   left: 30%;
+   top: 10%;
+}
+
+.project-img{
+display:  grid;
+gap: 70px;
+}
+#project-img{
+    height: 150px;
+    z-index: 100;
+position: relative;
+top: 140px;
+left: 10px;
+border-radius: 20px;
+box-shadow: 1px 1px 10px skyblue;
+transition: all;
+transition-duration: 1s;
+}
+#project-img:hover{
+    box-shadow: 1px 1px 10px blue;
+    height:160px ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+/* Large screens (desktops) */
+@media (min-width: 1200px) {
+    .inner-div {
+        height: 30vh;
+        width: 30vh;
+        position: relative;
+        right: 30px;
+        padding: 0%;
+        border-radius: 40px;
+        box-shadow: 2px 2px 30px rgb(221, 224, 9);
+    }
+}
+.inner-project:hover{
+    background-color: antiquewhite;
+}
+
+</style>
+<body>
+ 
+<!-- nav-start -->
+    <a href=""> <img src="btn.png" alt="" id="music-btn"> </a>
+      <div class="nav">
+        <a href="index.html" class="Home">Home</a> 
+        <a href="" class="Home">About</a> 
+        <a href="project.html" class="Home">Project</a> 
+        <a href="contact.html" class="Home">Contact</a> 
+      </div>
+      <div id="nav-back"></div>
+<!--nav end-->
+
+<!-- bg -->
+<img src="pc-bg.jpg" alt="" id="project-bg"style="height: 3500px; width: 100%; position:absolute; top: 0px; right: 0px; left: 0px;">
+    
+<h1 id="heading">PROJECTS:</h1>
+
+<div class="project-img">
+   <img src="tkd1.png" alt="" id="project-img">
+    <img src="fotball2.png" alt="" id="project-img">
+    <img src="calender1.png" alt=""id="project-img">
+    <img src="shopping1.png" alt=""id="project-img">
+    <img src="shoping2.png" alt="" id="project-img">
+    <img src="simple portfolio .png" alt=""id="project-img">
+    <img src="" alt=""id="project-img">
+</div>
+
+ <!-- mobile bg -->
+<img src="https://i.pinimg.com/736x/39/b5/99/39b599ffd87f0631e204ec1bc65f8b2f.jpg" alt="" id="mobile-bg">
+    <script src="project.js">
+        let button = document.querySelectorAll("#music-btn");
+
+
+
+let homeButtons = document.querySelectorAll(".Home");
+
+homeButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    alert("You want to open it?");
+  });
+});
+
+    </script>
+</body>
+</html>
